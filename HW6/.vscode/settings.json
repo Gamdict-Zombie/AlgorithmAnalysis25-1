@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "istream": "cpp",
+        "string": "cpp",
+        "ostream": "cpp",
+        "queue": "cpp",
+        "iomanip": "cpp"
+    }
+}
